@@ -19,8 +19,10 @@ function WorkSection() {
               <h2>Apple Business Essentials</h2>
               <h3>Apple</h3>
               <p className="description">
-                This exploration centers on crafting an engaging brand, selecting an appealing color
-                palette, and utilizing captivating imagery to enhance the overall user experience.
+                Apple Business Essentials is a comprehensive solution designed to help small
+                businesses manage their Apple devices, apps, and employees all in one place. This
+                project focused on building new features and an engaging and intuitive user
+                experience that reflects Apple's commitment to simplicity and elegance.{' '}
               </p>
               <button className="btn-detail" onClick={() => navigate('/apple')}>
                 View detail works
@@ -49,9 +51,11 @@ function WorkSection() {
               <h2>MDM & DEP</h2>
               <h3>Fleetsmith</h3>
               <p className="description">
-                Soft color schemes ensure a visually pleasing experience, aiming to keep users
-                engaged and at ease while navigating this site, in hopes that all the information we
-                wish to convey is easily absorbed by the user.
+                Fleetsmith (acquired by Apple in 2020) provided Mobile Device Management (MDM) for
+                Apple devices. As a frontend engineer on the Growth team, I focused on expanding
+                customer acquisition by building enterprise authentication capabilities and
+                optimizing conversion across the marketing website and web application to attract
+                SMB and startup customers.
               </p>
               <button className="btn-detail" onClick={() => navigate('/fleetsmith')}>
                 View detail works
