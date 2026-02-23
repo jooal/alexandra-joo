@@ -1,6 +1,26 @@
+import { useState, useEffect } from 'react';
 import Profile from '../assets/prof.jpeg';
 
 function Hero() {
+  const [displayedText, setDisplayedText] = useState('');
+  const [isTypingComplete, setIsTypingComplete] = useState(false);
+  const fullText = "Hello! I'm Alex";
+  
+  useEffect(() => {
+    let currentIndex = 0;
+    const typingInterval = setInterval(() => {
+      if (currentIndex <= fullText.length) {
+        setDisplayedText(fullText.slice(0, currentIndex));
+        currentIndex++;
+      } else {
+        clearInterval(typingInterval);
+        setIsTypingComplete(true);
+      }
+    }, 100); 
+
+    return () => clearInterval(typingInterval);
+  }, []);
+
   const scrollToWork = () => {
     const workSection = document.querySelector('.work-section');
     if (workSection) {
@@ -16,7 +36,10 @@ function Hero() {
             <img src={Profile} alt="Alex Joo" />
           </div>
           <div className="hero-text">
-            <h1>Hello! I'm Alex</h1>
+            <h1>
+              {displayedText}
+              {!isTypingComplete && <span className="cursor-blink">|</span>}
+            </h1>
           </div>
         </div>
         <div className="hero-right">

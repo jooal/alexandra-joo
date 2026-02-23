@@ -60,6 +60,12 @@ function ThoughtsSection() {
       thumbnail:
         'https://replacehumans.ai/wp-content/uploads/2025/01/Untitled-design-2025-01-28T101702.381.png',
     },
+    {
+      title: 'Claude',
+      url: 'https://claude.ai/',
+      thumbnail:
+        'https://mintlify.s3.us-west-1.amazonaws.com/anthropic/_generated/favicon/apple-touch-icon.png?v=3',
+    },
   ];
 
   const nextPodcast = useCallback(() => {
@@ -134,22 +140,22 @@ function ThoughtsSection() {
             </div>
             <div className="bento-card-content">
               <div className="bento-item">
-                <p className="bento-item-title">Finding joy in the work, not just the outcomes</p>
                 <p className="bento-item-description">
-                  The deepest satisfaction comes from being immersed in a problem, not just from
-                  shipping features. Designing work around that feeling of flow rather than
-                  constantly chasing the next milestone is a harder optimization problem than it
-                  appears
+                  The more experience I gain, the more I realize how much culture and environment
+                  shape everything. The same person can thrive or completely stall depending on
+                  where they're planted. Great work doesn't just come from talented people, it comes
+                  from teams that feel psychologically safe, leadership that actually listens, and
+                  an environment where people are set up to do their best work. The company culture
+                  isn't a perk. It's the foundation.
                 </p>
               </div>
               <div className="bento-item">
-                <p className="bento-item-title">The pendulum swing back to human-made things</p>
                 <p className="bento-item-description">
-                  We're drowning in AI-generated content and approaching a saturation point. People
-                  are starting to crave proof of human effort, the imperfections, the personal
-                  voice, the time invested. Handwritten notes, small-batch creators, websites that
-                  feel like someone actually built them. There's going to be a premium on
-                  "verifiably human".
+                  As companies rush to implement AI, the instinct is to bolt it onto existing
+                  workflows. The real unlock isn't using AI to speed up human processes, it's
+                  rethinking the process entirely around AI with a human in the loop. The teams
+                  getting it right aren't asking "how do we add AI here?" they're asking "how do
+                  we rebuild this process with AI at the center?"
                 </p>
               </div>
             </div>

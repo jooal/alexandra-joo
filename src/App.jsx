@@ -9,6 +9,7 @@ import Footer from './components/Footer';
 import ClickSpark from './components/ClickSpark';
 import Apple from './pages/Apple';
 import Fleetsmith from './pages/Fleetsmith';
+import ProjectSection from './components/ProjectSection';
 
 function Home() {
   return (
@@ -18,6 +19,7 @@ function Home() {
       <WorkSection />
       <ThoughtsSection />
       <ExtrasSection />
+      <ProjectSection />
       <Footer />
     </>
   );
